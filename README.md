@@ -1,9 +1,20 @@
-- 👋 Hi, I’m kinglemani
-- 👀 I’m interested in cyber security
-- 🌱 I’m currently learning programming
-- 💞️ I’m looking to collaborate on web development
-- 📫 How to reach me email:kinglemani012@gmail.com
-- or call now on +265887176130
+# Frontend Web Developer
+
+Intermediate experience  in working with `Frontend web development` tools such 
+- HTML5
+- CSS3
+- JavaScript
+- Git
+
+----------
+
+Intermediate experience with `modern web development` tools such as 
+- Node JS
+- React
+
+----------
+  
+I also have experience in `contributing to open source projects` and `collaborations on Github`.
 
 <!---
 kinglemani/kinglemani is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
