@@ -34,7 +34,7 @@ My interests sit at the intersection of development and design. I enjoy writing 
 ### ⚛️ Frameworks & Libraries
 
 <p>
-&#x20; <img src="[https://skillicons.dev/icons?i=react,tailwind,vite](https://skillicons.dev/icons?i=react,tailwind,vite)" alt="React, Tailwind CSS and Vite" />
+&#x20; <img src="https://skillicons.dev/icons?i=react,tailwind,vite" alt="React, Tailwind CSS and Vite" />
 </p>
 
 ### 🎨 Design & Illustration
