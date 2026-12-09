@@ -2,7 +2,7 @@
 
 ### `Frontend Developer` · `Digital Designer` · `JavaScript Enthusiast` · `Lifelong Learner` · `Vibe Coder`
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+ideas+into+digital+experiences.;Designing+with+creativity+and+purpose.;Learning%2C+building%2C+and+evolving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Building+ideas+into+digital+experiences.;Designing+with+creativity+and+purpose.;Learning%2C+building%2C+and+evolving)." alt="Typing introduction" /> \</p>
+<p align="center"><img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+ideas+into+digital+experiences.;Designing+with+creativity+and+purpose.;Learning%2C+building%2C+and+evolving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Building+ideas+into+digital+experiences.;Designing+with+creativity+and+purpose.;Learning%2C+building%2C+and+evolving)." alt="Typing introduction" /></p>
 
 ---
 
