@@ -20,7 +20,7 @@ Intermediate experience with `modern web development` tools such as
 
 ----------
   
-I also have experience in `contributing to open source projects` and `collaborations on Github`.
+I also have experience in `contributing to open source projects` and `collaborations on Github`. I `vibe code` where necessity arises.
 
 <!---
 kinglemani/kinglemani is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
