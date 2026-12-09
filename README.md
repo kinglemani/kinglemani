@@ -28,9 +28,7 @@ My interests sit at the intersection of development and design. I enjoy writing 
 ### 💻 Languages
 
 <p>
-&#x20; ![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-![JavaScript](https://skillicons.dev/icons?i=js)
+&#x20; <img src="https://skillicons.dev/icons?i=html,css,js" />
 </p>
 
 ### ⚛️ Frameworks & Libraries
