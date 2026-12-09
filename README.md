@@ -2,7 +2,7 @@
 
 ### `Frontend Developer` · `Digital Designer` · `JavaScript Enthusiast` · `Lifelong Learner` · `Vibe Coder`
 
-<p align="center"><img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+ideas+into+digital+experiences.;Designing+with+creativity+and+purpose.;Learning%2C+building%2C+and+evolving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Building+ideas+into+digital+experiences.;Designing+with+creativity+and+purpose.;Learning%2C+building%2C+and+evolving)." alt="Typing introduction" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+ideas+into+digital+experiences.;Designing+with+creativity+and+purpose.;Learning%2C+building%2C+and+evolving." alt="Typing introduction" /></p>
 
 ---
 
@@ -39,7 +39,7 @@ My interests sit at the intersection of development and design. I enjoy writing 
 
 ### 🎨 Design & Illustration
 
-<p>   <img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-original.svg)" height="48" alt="Adobe Illustrator" />   &nbsp;&nbsp;   <img src="[https://upload.wikimedia.org/wikipedia/commons/0/0d/Inkscape_Logo.svg](https://upload.wikimedia.org/wikipedia/commons/0/0d/Inkscape_Logo.svg)" height="48" alt="Inkscape" /> </p>
+<p>   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-original.svg" height="48" alt="Adobe Illustrator" />   &nbsp;&nbsp;   <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Inkscape_Logo.svg" height="48" alt="Inkscape" /> </p>
 
 **Creative skills:**
 
@@ -51,12 +51,12 @@ My interests sit at the intersection of development and design. I enjoy writing 
 
 ### 🛠️ Runtime & Development Tools
 
-<p>   <img src="[https://skillicons.dev/icons?i=nodejs,git,github,vscode](https://skillicons.dev/icons?i=nodejs,git,github,vscode)" alt="Node.js, Git, GitHub and VS Code" /> </p>
+<p>   <img src="https://skillicons.dev/icons?i=nodejs,git,github,vscode" alt="Node.js, Git, GitHub and VS Code" /> </p>
 
 ### 🚀 Deployment & Platforms
 
 <p>
-&#x20; <img src="[https://skillicons.dev/icons?i=vercel](https://skillicons.dev/icons?i=vercel)" alt="Vercel" />
+&#x20; <img src="https://skillicons.dev/icons?i=vercel" alt="Vercel" />
 </p>
 
 ## 🚀 What I Do
@@ -105,15 +105,15 @@ Explore my repositories to see what I'm building.
 
 ## 📊 GitHub Statistics
 
-<p align="center">   <img height="165" src="[https://github-readme-stats.vercel.app/api?username=kinglemani&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=kinglemani\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="King Lemani's GitHub statistics" />   <img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kinglemani&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kinglemani\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used programming languages" /> </p>
+<p align="center">   <img height="165" src="https://github-readme-stats.vercel.app/api?username=kinglemani&show_icons=true&theme=tokyonight&hide_border=true" alt="King Lemani's GitHub statistics" />   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kinglemani&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" /> </p>
 
-<p align="center">   <img src="[https://streak-stats.demolab.com?user=kinglemani&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=kinglemani\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" /> </p>
+<p align="center">   <img src="https://streak-stats.demolab.com?user=kinglemani&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" /> </p>
 
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with developers, designers, creative thinkers, and technology enthusiasts.
 
-<p align="center">   <a href="[https://github.com/kinglemani](https://github.com/kinglemani)">     <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   </a> </p>
+<p align="center">   <a href="https://github.com/kinglemani">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />   </a> </p>
 
 ---
 
